@@ -1,7 +1,8 @@
 **Mission**
+
 “Perfecting the visualization of all datasets. Small or large.”
 
-Values
+**Values**
 * We value the needs of our clients.
 * We value readable, organized code that adhere to our strict standards. (see Coding Standards below)
 * We value simple, functional design.
