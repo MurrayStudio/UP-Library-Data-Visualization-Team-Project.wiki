@@ -22,6 +22,7 @@
 * On Deadlines. “The team shall meet at least once per week per deadline due to discuss what needs to be done and any possible changes that need to be made for work that has already been started”
 
 **Roles and Responsibilities**
+
 _Data Steward:_ Person will study, understand, and clean up all data required by the project. This person has expertise in statistics and a familiarity using a statistical analysis software.
 
 _Documentation Overseer:_ Person will ensure any documentation produced by the team is free of spelling and grammatical errors, formatted correctly, and contains all necessary information. They will perform a final check before submitting any files to Dr. Crenshaw. 
@@ -31,6 +32,7 @@ _Version Control Overseer:_ Person oversees the GitHub branch for the project. T
 **Protocols:**
 
 **The Intervention Protocol**
+
 If it has been deemed that a team member is not fulfilling their responsibilities, there will be a two stage process in order to get this member, and the team, back on the track to success.
 Level 1. During this stage, team members will sit down with the “troubled” member and get an understanding of the issue. If the “troubled” member is stuck on a problem and unsure of what to do, the team will provide resources and work together. When the problem has been successfully addressed, the team will conclude the meeting by reviewing what is required of members and talk about ways to prevent a similar case from happening again.
 If Level 1 has little to no success, then the next step will be:
