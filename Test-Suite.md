@@ -44,7 +44,8 @@ _Figure 1.00. How the visualization should look after completing test suite NAK-
 
 **Name:** “Hovering Displays More Info”
 
-**Purpose:** When successful, this test demonstrates the user's ability to view the simple interactive visualization that displays the average Confidence for Forming a Thesis for various master level institutions.
+**Purpose:** When successful, this test demonstrates that the user is able to see a tooltip that contains the following: the full name of each master level university and the exact value of the confidence.
+
 
 **Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer. The webpage has already been loaded and test NAK-1-00 has passed.
 
