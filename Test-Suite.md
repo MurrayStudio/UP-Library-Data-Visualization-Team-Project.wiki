@@ -21,7 +21,8 @@ _Note: In the remainder of this test suite, the unzip location shall be referred
 **Name:** “Chart is Displayed”
 
 **Purpose:** When successful, this test demonstrates the user's ability to view the simple interactive visualization that displays the average Confidence for Forming a Thesis for various master level institutions.
-Precondition: The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
+
+**Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
 
 **Steps:**
 
