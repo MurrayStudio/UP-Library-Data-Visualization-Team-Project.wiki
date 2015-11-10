@@ -35,6 +35,8 @@ Precondition: The computer is turned on and has an active connection to a networ
 
 _Figure 1.00. How the visualization should look after completing test suite NAK-1-00._
 
+***
+
 **Test Case Number:** NAK-1-01.
 
 **Author:** Matt Hino
