@@ -1,5 +1,6 @@
 # **Test Session Suite 1**
 **Product Name:** UP Library Data Visualization Project
+
 **Team Members:** Garrett Becker, Matt Hino, Shamus Murray
 # **Setup Information**
 1. Visit the github repository for the project: https://github.com/shamu11/UP-Library-Data-Visualization-Team-Project.
