@@ -5,3 +5,59 @@
 **Team Members:** Garrett Becker, Matt Hino, Shamus Murray
 
 # Setup Information
+
+1. Visit the github repository for the project: https://github.com/shamu11/UP-Library-Data-Visualization-Team-Project.
+
+2. Click on the button marked "Download zip" located in the bottom right corner of the repository page.
+
+3. Unzip the file, 'UP-Library-Data-Visualization-Team-Project-master.zip' downloaded in the previous step at a location of your choice.
+
+Note: In the remainder of this test suite, the unzip location shall be referred to as ‘~’.
+
+# Tests
+
+**Test Case Number:** NAK-2-00.
+
+**Author:** Shamus Murray
+
+**Name:** "Chart will change when filter is changed"
+
+**Purpose:** When Successful the chart will adjust the accordingly to match the selected filter and this demonstrates the user's ability to filter the chart according to the desired data set.
+
+**Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
+
+**Steps:**
+
+1. Open the Google Chrome Browser
+
+2. From the browser, visit: ~/public/index.html
+
+**Postcondition:** he browser displays the Google Chart for the confidence level data along with the other elements of the webpage. Affirm that the chart adjusts accordingly to match the desired filter. 
+
+![](http://i.imgur.com/KkQh0te.png)
+
+_Figure 1.00. How the visualization should look after completing test suite NAK-2-00._
+
+**Test Case Number:** NAK-2-01.
+
+**Author:** Matt Hino
+
+**Name:** "Hovering displays data when filtering the chart"
+
+**Purpose:** When successful, hovering over each bar will display the correct information for that specific filter where the user will see the following:  the full name of each master level university and the exact value of the confidence.
+
+**Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer. The webpage has already been loaded and test NAK-2-00 has passed.
+
+**Steps:**
+
+1. Open the Google Chrome Browser
+
+2. Type in the following url: ~/public/index.html
+
+3. Hover the mouse over the purple column. 
+
+**Postcondition:** The browser displays the Google Chart for the confidence level data. Affirm that there are 4 columns displaying the average confidence level for each master level university when the desired filter is selected. See Figure 2.01 below for the expected display.
+
+![](http://i.imgur.com/R9FWU6C.png)
+
+_Figure 2.01. How the visualization should look after completing test suite NAK-2-01._
