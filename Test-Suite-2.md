@@ -40,7 +40,7 @@ _Figure 1.00. How the visualization should look after completing test suite NAK-
 
 **Test Case Number:** NAK-2-01.
 
-**Author:** Matt Hino
+**Author:** Garrett Becker
 
 **Name:** "Hovering displays data when filtering the chart"
 
