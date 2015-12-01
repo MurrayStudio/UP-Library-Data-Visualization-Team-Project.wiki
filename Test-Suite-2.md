@@ -34,14 +34,13 @@ Note: In the remainder of this test suite, the unzip location shall be referred 
 
 3. Click Drop-down window (below graph) and select "Confidence in Using Scholarly Information."
 
-**Postcondition:** The browser displays shows a change in the Google Chart columns for the new confidence level data (Going from "Confidence in Writing a Thesis" to "Confidence in Using Scholarly Information."). Other elements of the webpage should remain the same. Affirm that the chart adjusts accordingly to match the desired filter by comparing to before the filter is applied to after the filter is applied. 
+**Postcondition:** The browser displays shows a change in the Google Chart columns for the new confidence level data (Going from "Confidence in Writing a Thesis" to "Confidence in Using Scholarly Information."). Other elements of the webpage should remain the same. Affirm that the chart adjusts accordingly to match the desired filter by comparing to before the filter is applied to after the filter is applied in the two figures below. 
 
-Before filter:
 ![](http://i.imgur.com/35ITpLt.png)
-After filter:
-![](http://i.imgur.com/7Shei6h.png)
+_Figure 1.00. How the visualization should look before completing test suite NAK-2-00._
 
-_Figure 1.00. How the visualization should look after completing test suite NAK-2-00._
+![](http://i.imgur.com/7Shei6h.png)
+_Figure 1.01. How the visualization should look after completing test suite NAK-2-00._
 
 **Test Case Number:** NAK-2-01.
 
