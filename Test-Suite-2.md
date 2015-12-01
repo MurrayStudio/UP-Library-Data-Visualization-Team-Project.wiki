@@ -37,10 +37,10 @@ Note: In the remainder of this test suite, the unzip location shall be referred 
 **Postcondition:** The browser displays shows a change in the Google Chart columns for the new confidence level data (Going from "Confidence in Writing a Thesis" to "Confidence in Using Scholarly Information."). Other elements of the webpage should remain the same. Affirm that the chart adjusts accordingly to match the desired filter by comparing to before the filter is applied to after the filter is applied in the two figures below. 
 
 ![](http://i.imgur.com/35ITpLt.png)
-_Figure 1.00. How the visualization should look before completing test suite NAK-2-00._
+_Figure 2.00. How the visualization should look before completing test suite NAK-2-00._
 
 ![](http://i.imgur.com/7Shei6h.png)
-_Figure 1.01. How the visualization should look after completing test suite NAK-2-00._
+_Figure 2.01. How the visualization should look after completing test suite NAK-2-00._
 
 **Test Case Number:** NAK-2-01.
 
@@ -48,7 +48,7 @@ _Figure 1.01. How the visualization should look after completing test suite NAK-
 
 **Name:** "Hovering displays data when filtering the chart"
 
-**Purpose:** When successful, hovering over each bar will display the correct information for that specific filter where the user will see the following:  the full name of each master level university and the exact value of the confidence.
+**Purpose:** When successful, hovering over each bar will display the correct information for that specific filter where the user will see the following: the full name of each master level university and the exact value of the confidence currently filtered.
 
 **Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer. The webpage has already been loaded and test NAK-2-00 has passed.
 
@@ -58,10 +58,12 @@ _Figure 1.01. How the visualization should look after completing test suite NAK-
 
 2. Type in the following url: ~/public/index.html
 
-3. Hover the mouse over the purple column. 
+3. Affirm "Confidence in Using Scholarly Information" filter is selected in the drop-down.
 
-**Postcondition:** The browser displays the Google Chart for the confidence level data. Affirm that there are 4 columns displaying the average confidence level for each master level university when the desired filter is selected. See Figure 2.01 below for the expected display.
+4. Hover the mouse over the red "SMC" column. 
+
+**Postcondition:** A small window ("tooltip") should appear next to the red "SMC" column detailing information for the correct confidence level selected in the dropdown (For this test is should be "Confidence in Using Scholarly Information"). See Figure 2.1 below for the expected display.
 
 ![](http://i.imgur.com/VaA96na.png)
 
-_Figure 2.01. How the visualization should look after completing test suite NAK-2-01._
+_Figure 2.1. How the visualization should look after completing test suite NAK-2-01._
