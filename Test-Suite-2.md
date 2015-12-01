@@ -1,4 +1,4 @@
-# Test Session Suite 1
+# Test Session Suite 2
 
 **Product Name:** UP Library Data Visualization Project
 
