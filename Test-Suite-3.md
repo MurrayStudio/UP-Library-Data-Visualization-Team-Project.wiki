@@ -6,7 +6,7 @@
 
 # Setup Information
 
-1. Visit the following URL to access the project: [team-nakatomi.tk](team-nakatomi.tk)
+1. Visit the following URL to access the project: team-nakatomi.tk
 
 # Tests
 
